@@ -11,7 +11,7 @@
     <ul>
         <li><a href="#booksselection">Story Books Section</a></li>
         <li><a href="#TextbookSection">Textbooks Section</a></li>
-        <li><a href="#">Place an Order</a></li>
+        <li><a href="#Orders">Place an Order</a></li>
     </ul>
     <hr>
     <section id="booksselection">
@@ -31,8 +31,8 @@
         <tr>
             <td><img src="assests\imgs\tim-alex-1i-P178kxHQ-unsplash.jpg" alt="" width="100px" height="140px"></td>
             <td>
-                <h4 style="margin: 0; padding: 0;">The Company of One</h4>
-                <small>Author: Enid Blyton</small>
+                <h4 style="margin: 0; padding: 0;">The Picure os Dorian Gray</h4>
+                <small>Author: Oscar Wilde</small>
                 <p>An interesting book about a young man who sells his soul to stay young forever and get away with sins</p>
             </td>
 
@@ -70,5 +70,28 @@
     <a href="#">⬆️Back to top</a>
     </section>
     <hr>
+    <section id="Orders">
+        <h2>🛒 Quick Order Reservation</h2>
+        <p>Fill our this form to reserve your books before coming to the store</p>
+        <form>
+            <fieldset>
+                <legend>Order Details</legend>
+                <label for="text">Student Admission No:</label><br>
+                <input type="text" placeholder="e.g., ST-1234"><br><br>
+                <label for="book">Select Book to Reserve:</label><br>
+                <select name="" id="">
+                    <option value="1">Company Of One</option>
+                    <option value="2">The Picture of Dorian Gray</option>
+                </select><br><br>
+                <label for="date">Preferred Collection Date:</label><br>
+                <input type="date"><br><br>
+                <label for="notes">Special Notes/Instructions</label><br>
+                <textarea name="" id="" placeholder="Any specific requirements" style="width: 500px; height: 60px;"></textarea><br><br>
+                <button type="submit">Submit Reservation</button>
+                <button type="reset">Reset Form</button>
+            </fieldset>
+        </form><br> 
+        <small>© 2026 Apex School BookShop Mangement System</small>
+    </section>
 </body>
 </html>
